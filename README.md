@@ -1,6 +1,6 @@
 # Privacy Policy — Aba K Garne? (अब के गर्ने?)
 
-**Effective date:** 30 November 2026  
+**Effective date:** 27 December 2026  
 **App:** Aba K Garne? (`com.abakgarne.app`)
 
 Aba K Garne? is an offline-first mobile app for games, decisions, group fun, and creative activities. This policy explains what the app can access, what stays on your device, and how to manage your data.
@@ -15,7 +15,7 @@ This policy describes the data practices of the independent developer of Aba K G
 
 - **Camera and selected images:** If you choose a selfie or photo-based activity, the app may access your camera or an image you select through your device's photo picker. Image processing occurs on your device.
 - **Creations:** The app may save photos, edited images, doodles, cards, and other creations as local files, with associated local records, when you choose to save them.
-- **Games and preferences:** The app may store game scores, personal bests, activity or decision history, language, display and accessibility preferences, and other app settings locally. Certain private group-session answers or votes are kept only for that session.
+- **Games and preferences:** The app may store game scores, personal bests, activity or decision history, language, display and accessibility preferences, and other app settings locally. Certain private group-session answers or votes are kept only for that session. Khaja Cup forgets player names when you close it, unless you switch on "Keep this group". Then the names are saved in the app on your phone, and you can delete them at any time. Your phone's own backup may include them.
 - **Permissions:** Camera permission is used for optional camera features. On older Android versions, a limited storage-write permission may be used when saving a picture. You can decline camera access and use other features.
 
 The app does not require your name, email address, phone number, location, contacts, or account registration. It does not intentionally collect advertising identifiers and does not integrate in-app advertising, analytics, or remote crash-reporting services.
