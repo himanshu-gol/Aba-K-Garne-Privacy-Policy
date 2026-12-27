@@ -1,6 +1,6 @@
 # Privacy Policy — Aba K Garne? (अब के गर्ने?)
 
-**Effective date:** 27 December 2026  
+**Effective date:** 28 December 2026  
 **App:** Aba K Garne? (`com.abakgarne.app`)
 
 Aba K Garne? is an offline-first mobile app for games, decisions, group fun, and creative activities. This policy explains what the app can access, what stays on your device, and how to manage your data.
