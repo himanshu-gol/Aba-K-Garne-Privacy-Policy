@@ -17,6 +17,8 @@ This policy describes the data practices of the independent developer of Aba K G
 - **Creations:** The app may save photos, edited images, doodles, cards, and other creations as local files, with associated local records, when you choose to save them.
 - **Games and preferences:** The app may store game scores, personal bests, activity or decision history, language, display and accessibility preferences, and other app settings locally. Certain private group-session answers or votes are kept only for that session. Khaja Cup forgets player names when you close it, unless you switch on "Keep this group". Then the names are saved in the app on your phone, and you can delete them at any time. Your phone's own backup may include them.
 - **Permissions:** Camera permission is used for optional camera features. On older Android versions, a limited storage-write permission may be used when saving a picture. You can decline camera access and use other features.
+- **Notifications (optional):** If you say yes, your phone shows you reminders about the day's challenge or a game. The app prepares them on your device; no server sends them. For this it keeps, on your device, the next reminders (with your best score, if a reminder mentions it), which ones were already shown, and the last date you played. Android 13 and newer ask for your permission first. The app can also set the next reminder again after your phone restarts. You can switch reminders off at any time in the app's Settings or your phone's settings.
+- **Dares:** A dare link carries a game round and the result to beat, not your name. The first time the app opens, it asks the Google Play app on your phone, once, whether it was installed from a dare link, so that the dare can be waiting for you. The answer stays on your device.
 
 The app does not require your name, email address, phone number, location, contacts, or account registration. It does not intentionally collect advertising identifiers and does not integrate in-app advertising, analytics, or remote crash-reporting services.
 
@@ -47,6 +49,8 @@ Aba K Garne? is intended primarily for young adults and is not specifically desi
 ## 7. Third-party services and this policy page
 
 Core app features work offline without cloud services. If you choose to share content, your operating system and the destination app are involved.
+
+A dare link opens a page on the app's website, `abakgarne.pages.dev`, if the app isn't installed. The website's hosting provider may process routine technical information needed to serve that page. The round and the result in the link are not sent to the website. If you continue from there to Google Play to install the app, they are passed to Google Play with that link, so that the dare is waiting when you first open the app.
 
 When you view this policy on GitHub, GitHub may process routine technical information associated with delivering the website. That activity is separate from using the Aba K Garne? mobile app; see [GitHub's Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
